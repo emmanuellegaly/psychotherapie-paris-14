@@ -50,6 +50,18 @@
   dt { .titre(@titre-3; @interligne-serre); margin-bottom: 0.45rem; }
   dd { margin: 0; max-width: 38em; color: @ardoise; }
 }
+// Variante numérotée (schéma d'un parcours en étapes : pages par difficulté).
+// Un chiffre dans une pastille laiton devant chaque titre ; même police de titre que le reste.
+.etapes--numerotees {
+  counter-reset: etape; margin: 1.25rem 0 1.75rem;
+  > div { counter-increment: etape; position: relative; padding-left: 3.1rem; }
+  dt::before {
+    content: counter(etape); position: absolute; left: 0; top: 1.15rem;
+    width: 2.1rem; height: 2.1rem; border-radius: 50%; border: 1px solid @laiton;
+    display: flex; align-items: center; justify-content: center;
+    font-family: @police-titre; font-size: 1rem; line-height: 1; color: @brun-rouge;
+  }
+}
 
 // ---------- Infos pratiques : une ligne sobre, séparée par des points ----------
 .infos-pratiques {
