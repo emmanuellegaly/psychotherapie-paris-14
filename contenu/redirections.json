@@ -1,6 +1,7 @@
 [
-  { "de": "/articles/depression-traitement/", "vers": "/depression-et-traitement/" },
+  { "de": "/articles/depression-traitement/", "vers": "/psychotherapie-depression/" },
   { "de": "/psychotherapie-paris-14eme-75014/", "vers": "/prise-de-rendez-vous/" },
   { "de": "/prise-de-rendez-vous-en-ligne/", "vers": "/prise-de-rendez-vous/" },
-  { "de": "/au-dela-des-mots-seance-gestalt-therapie/", "vers": "/gestalt-therapie-comment-ca-marche/" }
+  { "de": "/au-dela-des-mots-seance-gestalt-therapie/", "vers": "/gestalt-therapie-comment-ca-marche/" },
+  { "de": "/depression-et-traitement/", "vers": "/psychotherapie-depression/" }
 ]
