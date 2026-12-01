@@ -449,6 +449,9 @@ async function construire() {
   ecrireSortie('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`);
   ecrireSortie('CNAME', new URL(site.url).hostname + '\n');
   ecrireSortie('.nojekyll', '');
+  // Clé IndexNow : permet de demander à Bing de relire les pages modifiées (2026-12-01)
+  const CLE_INDEXNOW = 'b7e4c1a95d3f4e2a8c6b0d9f1e7a3c52';
+  ecrireSortie(`${CLE_INDEXNOW}.txt`, CLE_INDEXNOW);
 
   const poids = resultats.filter(r => !r.chemin.endsWith('.html')).map(r => r.poids);
   console.log(`Site construit dans docs/ : ${resultats.length} pages, ${redirections.length} redirection(s), ${urls.length} adresses dans le plan du site.`);
