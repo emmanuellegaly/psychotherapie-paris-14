@@ -63,6 +63,7 @@
 
 // ---------- Rencontrer ----------
 .rencontre { display: grid; gap: 2.25rem; }
+@media (min-width: @r-900) { .rencontre-mobile { display: none; } } // sur ordinateur, les titres sont listés plus bas
 .rencontre-texte > p { max-width: 36em; }
 .rencontre-portrait { max-width: 24rem; position: relative; z-index: 0; }
 .rencontre-portrait img { width: 100%; position: relative; }
