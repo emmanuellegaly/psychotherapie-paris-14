@@ -48,7 +48,6 @@
       "https://www.psychotherapie-paris-14.fr/images/cabinet-vue-principale-1600.jpg",
       "https://www.psychotherapie-paris-14.fr/images/portrait-emmanuelle-galy-1200.jpg"
     ],
-    "priceRange": "90 € la séance",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "32 rue Rémy Dumoncel",
